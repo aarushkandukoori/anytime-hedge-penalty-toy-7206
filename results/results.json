@@ -1,0 +1,14 @@
+{
+  "fixed_at_H_div_20": 2.3022,
+  "fixed_at_H": 0.9889,
+  "fixed_at_20H": 2.3415,
+  "dec_c2_min_over_t": 1.2261,
+  "dec_c2_max_over_t": 1.4034,
+  "best_c_n1e6": 2.0,
+  "best_worst_n1e2": 1.3971,
+  "best_worst_n1e6": 1.3908,
+  "best_worst_n1e18": 1.3775,
+  "bound_floor_on_c_grid": 1.4142,
+  "below_bounds": "yes",
+  "brute_force_gap": 1.07e-14
+}
